@@ -1,0 +1,13 @@
+{
+  "assignment": "project3",
+  "allowed": [
+    "project3.py",
+    "assignment13.py",
+    "assignment17.py",
+    "assignment19.py",
+    "assignment20.py",
+    "Nechelik_depth.dat"
+  ],
+  "tests": [],
+  "message": "Complete project 3"
+}
